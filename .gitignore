@@ -1,4 +1,5 @@
 CMakeFiles/
 CMakeCache.txt
+build/
 code
 cmake-build-*/
